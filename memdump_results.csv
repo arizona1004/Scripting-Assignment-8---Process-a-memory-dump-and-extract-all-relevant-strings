@@ -1,13 +1,14 @@
 Content,Type,Frequency
-server,Generic,322
+server,Generic,320
 manager,Generic,288
 protocol,Generic,246
 license,Generic,234
-service,Generic,157
+service,Generic,155
 remote,Generic,101
 control,Generic,85
 network,Generic,78
 windows,Generic,77
+trojan,Malware,72
 trojan,Generic,72
 agent,Generic,68
 system,Generic,64
@@ -22,7 +23,7 @@ cisco,Generic,40
 transfer,Generic,37
 microsoft,Generic,34
 unassigned,Generic,34
-oracle,Generic,32
+oracle,Generic,31
 services,Generic,31
 netview,Generic,30
 proxy,Generic,29
@@ -32,18 +33,17 @@ cluster,Generic,26
 resource,Generic,26
 session,Generic,25
 enterprise,Generic,24
-daemon,Generic,23
 systems,Generic,23
 administration,Generic,22
 directory,Generic,22
 internet,Generic,22
 saegatesoftware,Generic,22
 virtual,Generic,22
+daemon,Generic,21
 media,Generic,21
 video,Generic,21
 broker,Generic,20
 distributed,Generic,20
-twobase,Generic,20
 communication,Generic,19
 appletalk,Generic,18
 object,Generic,18
@@ -57,7 +57,6 @@ login,Generic,17
 point,Generic,17
 audio,Generic,16
 corporation,Generic,16
-device,Generic,16
 monitor,Generic,16
 openview,Generic,16
 prospero,Generic,16
@@ -72,6 +71,7 @@ alarm,Generic,14
 database,Generic,14
 default,Generic,14
 desktop,Generic,14
+device,Generic,14
 discovery,Generic,14
 relay,Generic,14
 terminal,Generic,14
@@ -102,6 +102,7 @@ alternate,Generic,10
 apple,Generic,10
 ardus,Generic,10
 associates,Generic,10
+backdoor,Malware,10
 compaq,Generic,10
 connection,Generic,10
 cruise,Generic,10
@@ -114,7 +115,6 @@ layer,Generic,10
 mapper,Generic,10
 multicast,Generic,10
 netbill,Generic,10
-netlock,Generic,10
 netopia,Generic,10
 places,Generic,10
 registry,Generic,10
@@ -138,7 +138,6 @@ cache,Generic,8
 central,Generic,8
 computing,Generic,8
 corba,Generic,8
-csoft,Generic,8
 datamover,Generic,8
 discover,Generic,8
 document,Generic,8
@@ -150,7 +149,6 @@ module,Generic,8
 monitoring,Generic,8
 multi,Generic,8
 netmike,Generic,8
-netserialext,Generic,8
 netspeak,Generic,8
 networks,Generic,8
 nimbus,Generic,8
@@ -167,7 +165,6 @@ research,Generic,8
 rockwell,Generic,8
 rootkit,Generic,8
 satellite,Generic,8
-silkp,Generic,8
 storage,Generic,8
 streaming,Generic,8
 targus,Generic,8
@@ -194,8 +191,6 @@ technologies,Generic,7
 accounting,Generic,6
 address,Generic,6
 admind,Generic,6
-americaonline,Generic,6
-apcpcpluswin,Generic,6
 apollo,Generic,6
 appserver,Generic,6
 ariel,Generic,6
@@ -211,6 +206,7 @@ command,Generic,6
 company,Generic,6
 conferencing,Generic,6
 controller,Generic,6
+csoft,Generic,6
 david,Generic,6
 dbase,Generic,6
 debug,Generic,6
@@ -219,7 +215,6 @@ direcpc,Generic,6
 display,Generic,6
 distribution,Generic,6
 dnsix,Generic,6
-dynamic,Generic,6
 eicon,Generic,6
 emulator,Generic,6
 encapsulation,Generic,6
@@ -232,7 +227,6 @@ icona,Generic,6
 instant,Generic,6
 interface,Generic,6
 kerio,Generic,6
-liebdevmgmt,Generic,6
 linux,Generic,6
 logging,Generic,6
 lotus,Generic,6
@@ -242,7 +236,6 @@ multimedia,Generic,6
 netbackup,Generic,6
 netbios,Generic,6
 newsedge,Generic,6
-objects,Generic,6
 perform,Generic,6
 power,Generic,6
 printer,Generic,6
@@ -264,7 +257,6 @@ scrambler,Generic,6
 secursight,Generic,6
 serve,Generic,6
 shell,Generic,6
-shiva,Generic,6
 signal,Generic,6
 sitara,Generic,6
 socket,Generic,6
@@ -277,12 +269,10 @@ tivoli,Generic,6
 tobit,Generic,6
 tracking,Generic,6
 update,Generic,6
-xinuexpansion,Generic,6
 zephyr,Generic,6
 check,Generic,5
 connect,Generic,5
 coordinator,Generic,5
-edonkey,Generic,5
 embedded,Generic,5
 input,Generic,5
 jetdirect,Generic,5
@@ -347,19 +337,15 @@ convergence,Generic,4
 corel,Generic,4
 creative,Generic,4
 csdmbase,Generic,4
-cycleserv,Generic,4
 databeam,Generic,4
 delivery,Generic,4
-dhcpv,Generic,4
 diagnose,Generic,4
 diagnostic,Generic,4
 dialpad,Generic,4
 dicom,Generic,4
-directplay,Generic,4
 discp,Generic,4
 dispatcher,Generic,4
-distinct,Generic,4
-dxmessagebase,Generic,4
+dynamic,Generic,4
 easdaq,Generic,4
 electronic,Generic,4
 elvin,Generic,4
@@ -391,7 +377,6 @@ health,Generic,4
 heartbeat,Generic,4
 hello,Generic,4
 hpoms,Generic,4
-hpstgmgr,Generic,4
 hybrid,Generic,4
 hypercom,Generic,4
 ideafarm,Generic,4
@@ -408,17 +393,14 @@ installation,Generic,4
 instruments,Generic,4
 interactive,Generic,4
 interpretation,Generic,4
-irdmi,Generic,4
 isoipsigport,Generic,4
 ixchange,Generic,4
-jamct,Generic,4
 language,Generic,4
 legent,Generic,4
 library,Generic,4
 local,Generic,4
 locus,Generic,4
 lontalk,Generic,4
-lonworks,Generic,4
 maintenance,Generic,4
 managed,Generic,4
 managers,Generic,4
@@ -453,7 +435,6 @@ passgo,Generic,4
 person,Generic,4
 phatbot,Generic,4
 photon,Generic,4
-piranha,Generic,4
 plane,Generic,4
 planning,Generic,4
 plato,Generic,4
@@ -478,6 +459,7 @@ seagate,Generic,4
 sentinel,Generic,4
 sercomm,Generic,4
 shaft,Generic,4
+shiva,Generic,4
 single,Generic,4
 smart,Generic,4
 softbench,Generic,4
@@ -489,7 +471,6 @@ statsci,Generic,4
 steward,Generic,4
 stream,Generic,4
 sunscalar,Generic,4
-swismgr,Generic,4
 switch,Generic,4
 swith,Generic,4
 sybase,Generic,4
@@ -512,7 +493,6 @@ utility,Generic,4
 vacdsm,Generic,4
 vcard,Generic,4
 venus,Generic,4
-vision,Generic,4
 vista,Generic,4
 volume,Generic,4
 watchdog,Generic,4
@@ -544,6 +524,7 @@ google,Generic,3
 hardware,Generic,3
 install,Generic,3
 instance,Generic,3
+linux.ramen.worm,Malware,3
 madcap,Generic,3
 micro,Generic,3
 mitglieder,Generic,3
@@ -555,7 +536,6 @@ norton,Generic,3
 notes,Generic,3
 phone,Generic,3
 ramen,Generic,3
-raven,Generic,3
 receive,Generic,3
 redhat,Generic,3
 runner,Generic,3
@@ -574,7 +554,6 @@ abarsd,Generic,2
 abbaccuray,Generic,2
 abtact,Generic,2
 accord,Generic,2
-acmaint,Generic,2
 acmsoda,Generic,2
 acptsys,Generic,2
 across,Generic,2
@@ -630,13 +609,11 @@ ascend,Generic,2
 ashwin,Generic,2
 asics,Generic,2
 asipregistry,Generic,2
-asnaacceler,Generic,2
 aspeclmd,Generic,2
 asprovatalk,Generic,2
 asynchronous,Generic,2
 atexsstr,Generic,2
 atmtcp,Generic,2
-audctr,Generic,2
 audiofile,Generic,2
 audup,Generic,2
 auris,Generic,2
@@ -646,7 +623,6 @@ autodesk,Generic,2
 automatic,Generic,2
 automation,Generic,2
 avail,Generic,2
-avantageb,Generic,2
 avenue,Generic,2
 avian,Generic,2
 aviva,Generic,2
@@ -663,7 +639,6 @@ belarc,Generic,2
 bhevent,Generic,2
 bhfhs,Generic,2
 bhmds,Generic,2
-bhoedap,Generic,2
 bhoetty,Generic,2
 billing,Generic,2
 binary,Generic,2
@@ -708,7 +683,6 @@ caicci,Generic,2
 caiccipc,Generic,2
 calendar,Generic,2
 callbacks,Generic,2
-caller,Generic,2
 calypso,Generic,2
 camber,Generic,2
 campaign,Generic,2
@@ -763,7 +737,6 @@ clutild,Generic,2
 cnhrp,Generic,2
 cntrl,Generic,2
 cobol,Generic,2
-codaauth,Generic,2
 cogitate,Generic,2
 cognex,Generic,2
 cogsys,Generic,2
@@ -781,11 +754,9 @@ comscm,Generic,2
 comtest,Generic,2
 concert,Generic,2
 conclave,Generic,2
-concomp,Generic,2
 concurrent,Generic,2
 conferencetalk,Generic,2
 confluent,Generic,2
-confsrvr,Generic,2
 connendp,Generic,2
 connlcli,Generic,2
 consulting,Generic,2
@@ -829,6 +800,7 @@ cvsup,Generic,2
 cyaserv,Generic,2
 cybercash,Generic,2
 cyborg,Generic,2
+cycleserv,Generic,2
 cylink,Generic,2
 cypress,Generic,2
 cytel,Generic,2
@@ -871,12 +843,14 @@ dialogic,Generic,2
 dialout,Generic,2
 digiman,Generic,2
 director,Generic,2
+directplay,Generic,2
 directvdata,Generic,2
 dirgis,Generic,2
 discard,Generic,2
 disclosures,Generic,2
 disco,Generic,2
 displayserver,Generic,2
+distinct,Generic,2
 dixie,Generic,2
 dmdocbroker,Generic,2
 docent,Generic,2
@@ -899,7 +873,7 @@ eagle,Generic,2
 eaglepoint,Generic,2
 earth,Generic,2
 ebinsite,Generic,2
-ecovisiong,Generic,2
+edonkey,Generic,2
 efficient,Generic,2
 efidiningport,Generic,2
 eforward,Generic,2
@@ -992,10 +966,7 @@ ftsrv,Generic,2
 function,Generic,2
 futrix,Generic,2
 galaxy,Generic,2
-gamegen,Generic,2
 gandalf,Generic,2
-gatedisc,Generic,2
-gatestat,Generic,2
 gdomap,Generic,2
 gemini,Generic,2
 geneous,Generic,2
@@ -1043,15 +1014,13 @@ hlserver,Generic,2
 holditch,Generic,2
 homestead,Generic,2
 honyaku,Generic,2
-hostcall,Generic,2
-hostd,Generic,2
 hostmanager,Generic,2
-hosts,Generic,2
 hotsync,Generic,2
 houdini,Generic,2
 hpidsadmin,Generic,2
 hpidsagent,Generic,2
 hpppsvr,Generic,2
+hpstgmgr,Generic,2
 husky,Generic,2
 hyper,Generic,2
 hypercube,Generic,2
@@ -1120,6 +1089,7 @@ ipass,Generic,2
 ipsendmsg,Generic,2
 ipswitch,Generic,2
 iquery,Generic,2
+irdmi,Generic,2
 irisa,Generic,2
 isakmp,Generic,2
 ismserver,Generic,2
@@ -1140,8 +1110,6 @@ jediserver,Generic,2
 jerand,Generic,2
 jetform,Generic,2
 jlicelmd,Generic,2
-jmact,Generic,2
-jmevt,Generic,2
 journee,Generic,2
 jserv,Generic,2
 jstel,Generic,2
@@ -1157,10 +1125,10 @@ kmscontrol,Generic,2
 kofax,Generic,2
 konshus,Generic,2
 korgo,Generic,2
+korgo worm,Malware,2
 kpasswd,Generic,2
 krcmd,Generic,2
 kryptolan,Generic,2
-kuang,Generic,2
 kyoceranetdev,Generic,2
 labrat,Generic,2
 lambert,Generic,2
@@ -1203,6 +1171,7 @@ logic,Generic,2
 logical,Generic,2
 logistics,Generic,2
 logos,Generic,2
+lonworks,Generic,2
 lookup,Generic,2
 lpsrecommender,Generic,2
 lsrvr,Generic,2
@@ -1304,6 +1273,7 @@ multiplexed,Generic,2
 mumps,Generic,2
 murray,Generic,2
 musiconline,Generic,2
+mydoom.b,Malware,2
 mylex,Generic,2
 mylxamport,Generic,2
 myrtle,Generic,2
@@ -1324,14 +1294,12 @@ netangel,Generic,2
 netattachsdmp,Generic,2
 netchat,Generic,2
 netcheque,Generic,2
-netcomm,Generic,2
 netdevil,Generic,2
 netdragon,Generic,2
 netforce,Generic,2
 netgw,Generic,2
 netix,Generic,2
 netlabs,Generic,2
-netmap,Generic,2
 netml,Generic,2
 netmon,Generic,2
 netnews,Generic,2
@@ -1369,15 +1337,14 @@ normal,Generic,2
 normalpri,Generic,2
 notary,Generic,2
 novastor,Generic,2
-nremote,Generic,2
 nucleic,Generic,2
 objectmanager,Generic,2
+objects,Generic,2
 obrpd,Generic,2
 ocbinder,Generic,2
 ocean,Generic,2
 ocserver,Generic,2
 odette,Generic,2
-odialog,Generic,2
 offline,Generic,2
 ohimsrv,Generic,2
 olhost,Generic,2
@@ -1428,8 +1395,6 @@ pangolin,Generic,2
 paradym,Generic,2
 parallel,Generic,2
 partner,Generic,2
-paspar,Generic,2
-patroldb,Generic,2
 pcanywheredata,Generic,2
 pcanywherestat,Generic,2
 pciarray,Generic,2
@@ -1461,7 +1426,6 @@ pnbscada,Generic,2
 pocket,Generic,2
 polestar,Generic,2
 polling,Generic,2
-portmap,Generic,2
 portmapper,Generic,2
 portmaster,Generic,2
 possible,Generic,2
@@ -1472,7 +1436,6 @@ postscript,Generic,2
 powerclient,Generic,2
 powerguardian,Generic,2
 powerschool,Generic,2
-pproc,Generic,2
 pptconference,Generic,2
 prapi,Generic,2
 preferences,Generic,2
@@ -1515,7 +1478,6 @@ qadmifevent,Generic,2
 qadmifoper,Generic,2
 qbikgdp,Generic,2
 qcheck,Generic,2
-qdhcp,Generic,2
 qmaster,Generic,2
 qnxnetman,Generic,2
 qotps,Generic,2
@@ -1531,7 +1493,6 @@ raidplus,Generic,2
 rainbow,Generic,2
 ranger,Generic,2
 rapid,Generic,2
-rapido,Generic,2
 rasadv,Generic,2
 ratio,Generic,2
 rdlap,Generic,2
@@ -1708,10 +1669,8 @@ store,Generic,2
 storm,Generic,2
 street,Generic,2
 streettalk,Generic,2
-studios,Generic,2
 submission,Generic,2
 submitserver,Generic,2
-subntbcst,Generic,2
 suitcase,Generic,2
 suite,Generic,2
 suitjd,Generic,2
@@ -1764,7 +1723,6 @@ teedtap,Generic,2
 tekpls,Generic,2
 telaconsole,Generic,2
 telecommute,Generic,2
-teleconferencing,Generic,2
 telefinder,Generic,2
 telepathattack,Generic,2
 telepathstart,Generic,2
@@ -1919,7 +1877,6 @@ whoami,Generic,2
 whosells,Generic,2
 whosockami,Generic,2
 willy,Generic,2
-wincrash,Generic,2
 windb,Generic,2
 windd,Generic,2
 winddx,Generic,2
@@ -1962,18 +1919,29 @@ acrux,Generic,1
 agobot,Generic,1
 amazon,Generic,1
 analogx,Generic,1
-answerbook,Generic,1
 antivirus,Generic,1
 applix,Generic,1
 asylum,Generic,1
 autoconfig,Generic,1
 aware,Generic,1
 axent,Generic,1
+backdoor.domwis,Malware,1
+backdoor.optixp,Malware,1
+backdoor.tuxter,Malware,1
 backlog,Generic,1
 bagle,Generic,1
 bakbone,Generic,1
 bases,Generic,1
 battlenet,Generic,1
+beagle,Malware,1
+beagle.a,Malware,1
+beagle.ab,Malware,1
+beagle.b,Malware,1
+beagle.c,Malware,1
+beagle.l,Malware,1
+beagle.n,Malware,1
+beagle.v,Malware,1
+beagle.y,Malware,1
 bearshare,Generic,1
 binlsvc,Generic,1
 bittorrent,Generic,1
@@ -1997,7 +1965,6 @@ dave@google.com,Email,1
 debugging,Generic,1
 dectalk,Generic,1
 deepthroat,Generic,1
-defcon,Generic,1
 defrag,Generic,1
 devil,Generic,1
 diagnostics,Generic,1
@@ -2047,6 +2014,7 @@ japanese,Generic,1
 jetsend,Generic,1
 kanji,Generic,1
 korean,Generic,1
+kuang,Generic,1
 landesk,Generic,1
 limewire,Generic,1
 linksys,Generic,1
@@ -2067,6 +2035,8 @@ mimail,Generic,1
 morpheus,Generic,1
 msdtc,Generic,1
 msexchangemta,Generic,1
+mydoom.a,Malware,1
+mydoom.l,Malware,1
 nachi,Generic,1
 neomodus,Generic,1
 nessus,Generic,1
@@ -2127,7 +2097,6 @@ telekom,Generic,1
 tesla,Generic,1
 testing,Generic,1
 testtrack,Generic,1
-transd,Generic,1
 treasury,Generic,1
 trinity,Generic,1
 troff,Generic,1
@@ -2138,13 +2107,12 @@ umich,Generic,1
 unauthorized,Generic,1
 unoffically,Generic,1
 videotext,Generic,1
-webcam,Generic,1
 webmin,Generic,1
 wikipedia,Generic,1
-winosfi,Generic,1
+win32 trojan,Malware,1
+wincrash,Generic,1
 winqedit,Generic,1
 worldspan,Generic,1
-xcept,Generic,1
 xremote,Generic,1
 xribs,Generic,1
 xtramail,Generic,1
